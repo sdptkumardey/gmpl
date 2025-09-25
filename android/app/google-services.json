@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "500768478631",
+    "project_id": "gmpl-ed50d",
+    "storage_bucket": "gmpl-ed50d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:500768478631:android:121c2c7469aa5c34b71282",
+        "android_client_info": {
+          "package_name": "com.krishnatech.app_development.gmpl"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZtNQQrsC6i1D8vxG47cPmQgM_b2CH19A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
